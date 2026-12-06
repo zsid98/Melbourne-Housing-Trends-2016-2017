@@ -27,6 +27,9 @@ The source flat CSV file was transformed into a star schema in Power Query with 
 ## Data Model
 The dataset was modeled using a star schema with `FactProperties` as the central fact table (grain: one row per property sale) and `DimAgent`, `DimDate`, `DimHousingType`, `DimLocation`, and `DimMethod` as dimension tables. Analysis focused primarily on `DimDate`, `DimLocation`, and `DimHousingType`.
 
+<img width="1313" height="790" alt="image" src="https://github.com/user-attachments/assets/28944b97-c251-48da-a0c8-27218e2553dc" />
+
+
 ## Key DAX Measures (`_Measures`)
 - **Core and Time Intelligence:** `Median Price`, `2016 Median Price`, `2017 Median Price`, `YoY Median Sale Price %`, `Total Sales Volume`, `Total Dollar Volume`
 - **Trend and Mix-Shift Analysis:** `3-Month Rolling Median Price`, `% Sales in Below-Median Regions`, `% Sales in Below-Median Suburbs`
